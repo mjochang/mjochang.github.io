@@ -1,0 +1,471 @@
+
+/* =================================
+   COLOR PALETTE
+================================= */
+
+:root {
+    --parchment: #EDE6D5;
+    --forest: #283B2B;
+    --rust: #92502E;
+    --pistachio: #C6CCA4;
+    --espresso: #392D24;
+    --ivory: #FEFAED;
+    --muted: #786E5D;
+}
+
+/* =================================
+   GENERAL SETTINGS
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: var(--parchment);
+    color: var(--espresso);
+    font-family: Georgia, serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+::selection {
+    background-color: var(--pistachio);
+    color: var(--forest);
+}
+
+/* =================================
+   NAVIGATION
+================================= */
+
+nav {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 28px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #C2B8A5;
+}
+
+.monogram {
+    font-size: 22px;
+    font-style: italic;
+    color: var(--forest);
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: color 0.25s;
+}
+
+.nav-links a:hover {
+    color: var(--rust);
+}
+
+/* =================================
+   HOMEPAGE HEADER
+================================= */
+
+header {
+    text-align: center;
+    padding: 110px 25px 90px;
+}
+
+.eyebrow {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    line-height: 1.8;
+    color: var(--rust);
+}
+
+header h1 {
+    font-size: clamp(48px, 9vw, 115px);
+    font-weight: normal;
+    letter-spacing: -5px;
+    line-height: 1.05;
+    color: var(--forest);
+    margin: 25px 0 15px;
+}
+
+header h2 {
+    font-size: 25px;
+    font-weight: normal;
+    font-style: italic;
+    color: var(--rust);
+    margin: 20px 0;
+}
+
+.intro {
+    max-width: 460px;
+    margin: 25px auto;
+    font-size: 17px;
+    line-height: 1.8;
+    color: var(--muted);
+}
+
+.ornament {
+    margin-top: 40px;
+    font-size: 18px;
+    color: var(--rust);
+}
+
+/* =================================
+   MAIN CONTENT
+================================= */
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 35px;
+}
+
+section {
+    scroll-margin-top: 30px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #C2B8A5;
+    padding-bottom: 15px;
+    margin-bottom: 45px;
+    font-family: Arial, sans-serif;
+    text-transform: uppercase;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: var(--muted);
+}
+
+.section-copy h2,
+.journal h2 {
+    font-size: clamp(36px, 5vw, 62px);
+    font-weight: normal;
+    letter-spacing: -2px;
+    line-height: 1.1;
+    margin: 15px 0 25px;
+}
+
+.section-copy h2 {
+    color: var(--forest);
+}
+
+.section-copy p,
+.journal-content p {
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+.section-copy .eyebrow,
+.journal-content .eyebrow {
+    font-size: 10px;
+}
+
+.archive-note {
+    display: inline-block;
+    margin-top: 15px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid currentColor;
+    font-style: italic;
+    font-size: 14px;
+    color: var(--rust);
+}
+
+/* =================================
+   PHOTOGRAPHY SECTION
+================================= */
+
+.photography {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    align-items: center;
+    gap: 70px;
+    margin-bottom: 90px;
+}
+
+.photo-frame {
+    margin: 0;
+    background-color: var(--ivory);
+    padding: 15px;
+    box-shadow: 4px 8px 20px #392D2418;
+    transform: rotate(-1.5deg);
+    transition: transform 0.4s ease;
+}
+
+.photo-frame:hover {
+    transform: rotate(0deg);
+}
+
+.featured-photo {
+    aspect-ratio: 4 / 3;
+
+    background-color: var(--forest);
+
+    background-image:
+        url("images/featured.jpg"),
+        radial-gradient(
+            ellipse at top left,
+            #B5BA83,
+            #62734D 45%,
+            #283B2B 85%
+        );
+
+    background-size: cover;
+    background-position: center;
+}
+
+figcaption {
+    padding: 18px 5px 5px;
+    font-size: 12px;
+    font-style: italic;
+    color: var(--muted);
+}
+
+/* =================================
+   JOURNAL SECTION
+================================= */
+
+.journal {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--forest);
+    color: var(--ivory);
+    padding: 70px 60px;
+    margin-bottom: 90px;
+}
+
+.journal-content {
+    max-width: 500px;
+    position: relative;
+    z-index: 1;
+}
+
+.journal .eyebrow {
+    color: var(--pistachio);
+}
+
+.journal .archive-note {
+    color: #E3B98C;
+}
+
+.journal-decoration {
+    font-size: clamp(100px, 18vw, 240px);
+    font-style: italic;
+    color: var(--pistachio);
+    opacity: 0.17;
+    line-height: 1;
+    user-select: none;
+}
+
+/* =================================
+   ABOUT SECTION
+================================= */
+
+.about {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 80px;
+    align-items: center;
+    margin-bottom: 100px;
+}
+
+.personal-stamp {
+    background-color: var(--pistachio);
+    color: var(--forest);
+    aspect-ratio: 1;
+    max-width: 300px;
+    width: 100%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    outline: 1px solid var(--forest);
+    outline-offset: -15px;
+    transform: rotate(3deg);
+    transition: transform 0.4s ease;
+}
+
+.personal-stamp:hover {
+    transform: rotate(0deg);
+}
+
+.personal-stamp span {
+    font-family: Arial, sans-serif;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.personal-stamp strong {
+    font-weight: normal;
+    font-size: 75px;
+    font-style: italic;
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    background-color: var(--espresso);
+    color: var(--parchment);
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.footer-title {
+    font-size: 30px;
+    font-style: italic;
+    margin: 0 0 25px;
+}
+
+footer p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.copyright {
+    opacity: 0.6;
+    margin-top: 30px;
+    font-size: 11px;
+}
+
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 750px) {
+
+    nav {
+        padding: 25px 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    header {
+        padding: 70px 20px;
+    }
+
+    header h1 {
+        letter-spacing: -2px;
+    }
+
+    main {
+        padding: 0 25px;
+    }
+
+    .photography,
+    .about {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        margin-bottom: 60px;
+    }
+
+    .journal {
+        padding: 40px 30px;
+        margin-bottom: 60px;
+    }
+
+    .journal-decoration {
+        position: absolute;
+        right: -20px;
+        bottom: -20px;
+    }
+
+    .personal-stamp {
+        max-width: 230px;
+    }
+
+}
+
+/* Reduce motion when requested */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        transition: none !important;
+    }
+}
+
+/* =================================
+   PHOTOGRAPHY GALLERY
+================================= */
+
+.gallery-header {
+    padding: 70px 20px;
+}
+
+.gallery-header h1 {
+    font-size: clamp(48px, 7vw, 85px);
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 45px;
+    padding-bottom: 100px;
+    align-items: start;
+}
+
+.gallery-photo {
+    margin: 0;
+}
+
+.gallery-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: opacity 0.3s ease;
+}
+
+.gallery-photo img:hover {
+    opacity: 0.85;
+}
+
+.gallery-photo figcaption {
+    font-size: 13px;
+    padding: 15px 0;
+    color: var(--muted);
+    border-bottom: 1px solid #C2B8A5;
+}
+
+@media (max-width: 750px) {
+    .gallery {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
