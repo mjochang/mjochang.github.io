@@ -24,7 +24,7 @@ const collections = [
     ] },
     { id: 'crimson', name: 'Crimson', color: '#935452', description: 'Red, rose and saturated warmth.', photos: [
         { file: 'crimson1.jpg', title: 'Passion', location: 'Palo Alto', date: 'May 2,. 2022', alt: 'iPhone' },
-        { file: 'crimson2.JPG', title: 'F Market', location: 'San Francisco', date: 'December 6, 2026', alt: 'Nikon' },
+        { file: 'crimson2.jpg', title: 'F Market', location: 'San Francisco', date: 'December 6, 2026', alt: 'Nikon' },
         { file: 'crimson3.jpg', title: 'In the Distance', location: 'Ann Arbor', date: 'November 16, 2023', alt: 'iPhone' },
         { file: 'crimson4.jpg', title: 'Noise', location: 'Seattle', date: 'October 13, 2023', alt: 'iPhone' }
     ] },
